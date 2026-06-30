@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oaklandpestcontrolco.com/sitemap.xml
